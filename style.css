@@ -1,0 +1,50 @@
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    gap: 50px;
+}
+
+.card{
+    border-radius: 5px;
+    box-shadow:8px 4px 8px #e79339bb;
+    overflow: hidden;
+    width:400px;
+    background: #4cc7d21e;
+    
+
+}
+.card a{
+    text-decoration: none;
+}
+
+.card a h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:red;
+    text-decoration: none;
+    
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;  
+}
+
+body{
+    background: #000;
+}
+
+h1{
+    color: red;
+}
+h2{
+    color: aqua;
+}
+
+p{
+    color: #e79339bb;
+}
+
